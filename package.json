@@ -11,7 +11,7 @@
     "css:alle": "npm run css"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "1.56.1",
     "@tailwindcss/cli": "4.3.5",
     "tailwindcss": "4.3.5"
